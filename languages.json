@@ -1,0 +1,407 @@
+[
+  {
+    "language_code": "af",
+    "language_name": "Afrikaans",
+    "shorts_label": "Kortvideo's"
+  },
+  {
+    "language_code": "az",
+    "language_name": "Azərbaycan",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "id",
+    "language_name": "Bahasa Indonesia",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "ms",
+    "language_name": "Bahasa Malaysia",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "bs",
+    "language_name": "Bosanski",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "ca",
+    "language_name": "Català",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "cs",
+    "language_name": "Čeština",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "da",
+    "language_name": "Dansk",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "de",
+    "language_name": "Deutsch",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "et",
+    "language_name": "Eesti",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "en-IN",
+    "language_name": "English (India)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "en-GB",
+    "language_name": "English (UK)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "en",
+    "language_name": "English (US)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "es",
+    "language_name": "Español (España)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "es-419",
+    "language_name": "Español (Latinoamérica)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "es-US",
+    "language_name": "Español (US)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "eu",
+    "language_name": "Euskara",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "fil",
+    "language_name": "Filipino",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "fr",
+    "language_name": "Français",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "fr-CA",
+    "language_name": "Français (Canada)",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "gl",
+    "language_name": "Galego",
+    "shorts_label": "YouTube Shorts"
+  },
+  {
+    "language_code": "hr",
+    "language_name": "Hrvatski",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "zu",
+    "language_name": "IsiZulu",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "is",
+    "language_name": "Íslenska",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "it",
+    "language_name": "Italiano",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "sw",
+    "language_name": "Kiswahili",
+    "shorts_label": "Video Fupi"
+  },
+  {
+    "language_code": "lv",
+    "language_name": "Latviešu valoda",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "lt",
+    "language_name": "Lietuvių",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "hu",
+    "language_name": "Magyar",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "nl",
+    "language_name": "Nederlands",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "no",
+    "language_name": "Norsk",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "uz",
+    "language_name": "O‘zbek",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "pl",
+    "language_name": "Polski",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "pt-PT",
+    "language_name": "Português",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "pt",
+    "language_name": "Português (Brasil)",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ro",
+    "language_name": "Română",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "sq",
+    "language_name": "Shqip",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "sk",
+    "language_name": "Slovenčina",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "sl",
+    "language_name": "Slovenščina",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "sr-Latn",
+    "language_name": "Srpski",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "fi",
+    "language_name": "Suomi",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "sv",
+    "language_name": "Svenska",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "vi",
+    "language_name": "Tiếng Việt",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "tr",
+    "language_name": "Türkçe",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "bg",
+    "language_name": "Български",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "ky",
+    "language_name": "Кыргызча",
+    "shorts_label": "Кыска видеолор"
+  },
+  {
+    "language_code": "kk",
+    "language_name": "Қазақ Тілі",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "mk",
+    "language_name": "Македонски",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "mn",
+    "language_name": "Монгол",
+    "shorts_label": "Shorts"
+  },
+  {
+    "language_code": "sr",
+    "language_name": "Српски",
+    "shorts_label": "Шортси"
+  },
+  {
+    "language_code": "uk",
+    "language_name": "Українська",
+    "shorts_label": "YouTube Shorts"
+  },
+  {
+    "language_code": "el",
+    "language_name": "Ελληνικά",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "hy",
+    "language_name": "Հայերեն",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "iw",
+    "language_name": "עברית",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ur",
+    "language_name": "اردو",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ar",
+    "language_name": "العربية",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "fa",
+    "language_name": "فارسی",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ne",
+    "language_name": "नेपाली",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "mr",
+    "language_name": "मराठी",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "hi",
+    "language_name": "हिन्दी",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "as",
+    "language_name": "অসমীয়া",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "bn",
+    "language_name": "বাংলা",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "pa",
+    "language_name": "ਪੰਜਾਬੀ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "gu",
+    "language_name": "ગુજરાતી",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "or",
+    "language_name": "ଓଡ଼ିଆ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ta",
+    "language_name": "தமிழ்",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "te",
+    "language_name": "తెలుగు",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "kn",
+    "language_name": "ಕನ್ನಡ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ml",
+    "language_name": "മലയാളം",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "si",
+    "language_name": "සිංහල",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "th",
+    "language_name": "ภาษาไทย",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "lo",
+    "language_name": "ລາວ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "my",
+    "language_name": "ဗမာ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ka",
+    "language_name": "ქართული",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "am",
+    "language_name": "አማርኛ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "km",
+    "language_name": "ខ្មែរ",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "zh-CN",
+    "language_name": "中文 (简体)",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "zh-TW",
+    "language_name": "中文 (繁體)",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "zh-HK",
+    "language_name": "中文 (香港)",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ja",
+    "language_name": "日本語",
+    "shorts_label": "?"
+  },
+  {
+    "language_code": "ko",
+    "language_name": "한국어",
+    "shorts_label": "?"
+  }
+]
