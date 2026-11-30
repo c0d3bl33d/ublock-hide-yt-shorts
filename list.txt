@@ -1,7 +1,7 @@
 ! Title: Hide YouTube Shorts
 ! Description: Hide all traces of YouTube shorts videos on YouTube
 ! Version: 2026.11.30
-! Last modified: 2026-11-30 19:40
+! Last modified: 2026-11-30 20:50
 ! Expires: 2 weeks (update frequency)
 ! Homepage: https://github.com/c0d3bl33d/ublock-hide-yt-shorts
 ! License: https://github.com/c0d3bl33d/ublock-hide-yt-shorts/blob/master/LICENSE.md
@@ -25,7 +25,8 @@ www.youtube.com##ytd-mini-guide-entry-renderer:has(.ytd-mini-guide-entry-rendere
 www.youtube.com##yt-tab-shape:is([tab-title="Shorts"],[tab-title="YouTube Shorts"],[tab-title="Кыска видеолор"],[tab-title="Шортси"],[title="Kortvideo's"],[title="Video Fupi"])
 
 ! Hide shorts filter/category on top of homepage and search pages
-www.youtube.com##yt-chip-cloud-chip-renderer:has(.ytChipShapeInactive:is(:has-text("Shorts"),:has-text("YouTube Shorts"),:has-text("Кыска видеолор"),:has-text("Шортси"),:has-text("Kortvideo's"),:has-text("Video Fupi")))
+www.youtube.com##yt-chip-cloud-chip-renderer:has(.ytChipShapeInactive:has-text(/^(Shorts|YouTube Shorts|Кыска видеолор|Шортси|Kortvideo.s|Video Fupi)$/i))
+
 ! Hide shorts sections on search page
 www.youtube.com##ytm-shorts-lockup-view-model-v2:upward(grid-shelf-view-model)
 
