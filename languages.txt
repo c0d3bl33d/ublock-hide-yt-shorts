@@ -1,0 +1,42 @@
+# Supported YouTube interface languages and their localized "Shorts" labels
+# Format: Language - Label
+
+Български - Shorts
+Кыргызча - Кыска видеолор
+Қазақ Тілі - Shorts
+Македонски - Shorts
+Монгол - Shorts
+Српски - Шортси
+Українська - YouTube Shorts
+Afrikaans - Kortvideo's
+Azərbaycan - Shorts
+Bahasa Indonesia - Shorts
+Bahasa Malaysia - Shorts
+Bosanski - Shorts
+Català - Shorts
+Čeština - Shorts
+Dansk - Shorts
+Deutsch - Shorts
+Eesti - Shorts
+English (India) - Shorts
+English (UK) - Shorts
+English (US) - Shorts
+Español (España) - Shorts
+Español (Latinoamérica) - Shorts
+Español (US) - Shorts
+Euskara - Shorts
+Filipino - Shorts
+Français - Shorts
+Français (Canada) - Shorts
+Galego - YouTube Shorts
+Hrvatski - Shorts
+IsiZulu - Shorts
+Íslenska - Shorts
+Kiswahili - Video Fupi
+Latviešu valoda - Shorts
+Lietuvių - Shorts
+Magyar - Shorts
+Nederlands - Shorts
+Norsk - Shorts
+O‘zbek - Shorts
+Shqip - Shorts
