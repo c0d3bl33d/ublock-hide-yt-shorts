@@ -1,13 +1,6 @@
 # Supported YouTube interface languages and their localized "Shorts" labels
 # Format: Language - Label
 
-Български - Shorts
-Кыргызча - Кыска видеолор
-Қазақ Тілі - Shorts
-Македонски - Shorts
-Монгол - Shorts
-Српски - Шортси
-Українська - YouTube Shorts
 Afrikaans - Kortvideo's
 Azərbaycan - Shorts
 Bahasa Indonesia - Shorts
@@ -40,3 +33,10 @@ Nederlands - Shorts
 Norsk - Shorts
 O‘zbek - Shorts
 Shqip - Shorts
+Български - Shorts
+Кыргызча - Кыска видеолор
+Қазақ Тілі - Shorts
+Македонски - Shorts
+Монгол - Shorts
+Српски - Шортси
+Українська - YouTube Shorts
