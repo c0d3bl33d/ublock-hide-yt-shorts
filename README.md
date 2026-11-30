@@ -1,15 +1,10 @@
-# Hide YouTube Shorts List
+# Приховування YouTube Shorts
 
-A [uBlock Origin](https://github.com/gorhill/uBlock) filter list to hide all traces of YouTube shorts videos.
+Список фільтрів для [uBlock Origin](https://github.com/gorhill/uBlock), щоб повністю прибрати YouTube Shorts, з урахуванням української локалізації.
 
-This filter list might work with other content blockers, but I haven't looked into that (yet).
+Скопіюйте наведене нижче посилання, перейдіть до uBlock Origin > Панель керування > Списки фільтрів, прокрутіть сторінку до кінця та вставте посилання під заголовком «Імпорт...»:
+- [https://raw.githubusercontent.com/c0d3bl33d/ublock-hide-yt-shorts/master/list.txt](ubo:subscribe?location=https://raw.githubusercontent.com/c0d3bl33d/ublock-hide-yt-shorts/master/list.txt)
 
-Copy the link below, go to uBlock Origin > Dashboard > Filter lists, scroll to the bottom, and paste the link underneath the 'Import...' heading:
-- [https://raw.githubusercontent.com/gijsdev/ublock-hide-yt-shorts/master/list.txt](ubo:subscribe?location=https://raw.githubusercontent.com/gijsdev/ublock-hide-yt-shorts/master/list.txt)
+## Ліцензія
 
-## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md)
-
-## License
-
-See [LICENSE.md](LICENSE.md)
+Див. [LICENSE.md](LICENSE.md)
