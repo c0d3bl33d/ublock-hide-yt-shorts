@@ -25,8 +25,7 @@ www.youtube.com##ytd-mini-guide-entry-renderer:has(.ytd-mini-guide-entry-rendere
 www.youtube.com##yt-tab-shape:is([tab-title="Shorts"],[tab-title="YouTube Shorts"],[tab-title="Кыска видеолор"],[tab-title="Шортси"],[title="Kortvideo's"],[title="Video Fupi"])
 
 ! Hide shorts filter/category on top of homepage and search pages
-www.youtube.com##yt-chip-cloud-chip-renderer:has(.ytChipShapeInactive:-abp-contains("Shorts","YouTube Shorts","Кыска видеолор","Шортси","Kortvideo's","Video Fupi"))
-
+www.youtube.com##yt-chip-cloud-chip-renderer:has(.ytChipShapeInactive:is(:has-text("Shorts"),:has-text("YouTube Shorts"),:has-text("Кыска видеолор"),:has-text("Шортси"),:has-text("Kortvideo's"),:has-text("Video Fupi")))
 ! Hide shorts sections on search page
 www.youtube.com##ytm-shorts-lockup-view-model-v2:upward(grid-shelf-view-model)
 
