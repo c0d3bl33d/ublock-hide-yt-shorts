@@ -18,6 +18,7 @@ www.youtube.com##ytd-rich-item-renderer[rendered-from-rich-grid] ytm-shorts-lock
 
 ! Hide shorts button in sidebar
 www.youtube.com##ytd-guide-entry-renderer:has(.ytd-guide-entry-renderer:is([title="Shorts"],[title="YouTube Shorts"],[title="Кыска видеолор"],[title="Шортси"],[title="Kortvideo's"],[title="Video Fupi"]))
+
 ! Tablet resolution
 www.youtube.com##ytd-mini-guide-entry-renderer:has(.ytd-mini-guide-entry-renderer:is([title="Shorts"],[title="YouTube Shorts"],[title="Кыска видеолор"],[title="Шортси"],[title="Kortvideo's"],[title="Video Fupi"]))
 
