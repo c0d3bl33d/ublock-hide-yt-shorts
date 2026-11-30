@@ -1,54 +1,54 @@
-! Title: Hide YouTube Shorts
-! Description: Hide all traces of YouTube shorts videos on YouTube
-! Version: 2026.4.29
-! Last modified: 2026-04-29 19:49
+! Title: Приховування YouTube Shorts
+! Description: Список фільтрів uBlock Origin для приховування YouTube Shorts з урахуванням української локалізації
+! Version: 2026.11.30
+! Last modified: 2026-11-30 14:05
 ! Expires: 2 weeks (update frequency)
-! Homepage: https://github.com/gijsdev/ublock-hide-yt-shorts
-! License: https://github.com/gijsdev/ublock-hide-yt-shorts/blob/master/LICENSE.md
+! Homepage: https://github.com/c0d3bl33d/ublock-hide-yt-shorts
+! License: https://github.com/c0d3bl33d/ublock-hide-yt-shorts/blob/master/LICENSE.md
 
-! Hide all videos with the shorts indicator
+! Приховати всі відео з позначкою YouTube Shorts
 www.youtube.com##ytd-thumbnail-overlay-time-status-renderer[overlay-style="SHORTS"]:upward(ytd-video-renderer)
 
-! Remove generic shorts shelf except on history page
+! Прибрати звичайну полицю YouTube Shorts, окрім сторінки історії
 www.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytd-reel-shelf-renderer
 
-! Remove rich shelf shorts section
+! Прибрати розширену секцію з полицею YouTube Shorts
 www.youtube.com##ytd-rich-shelf-renderer[is-shorts],ytd-rich-shelf-renderer[is-shorts]:upward(ytd-rich-section-renderer)
 www.youtube.com##ytd-rich-item-renderer[rendered-from-rich-grid] ytm-shorts-lockup-view-model:upward(ytd-rich-item-renderer[rendered-from-rich-grid])
 
-! Hide shorts button in sidebar
-www.youtube.com##ytd-guide-entry-renderer:has(.ytd-guide-entry-renderer[title="Shorts"])
-! Tablet resolution
-www.youtube.com##ytd-mini-guide-entry-renderer:has(.ytd-mini-guide-entry-renderer[title="Shorts"])
+! Приховати кнопку YouTube Shorts у бічному меню
+www.youtube.com##ytd-guide-entry-renderer:has(.ytd-guide-entry-renderer[title="YouTube Shorts"])
+! Роздільна здатність планшета
+www.youtube.com##ytd-mini-guide-entry-renderer:has(.ytd-mini-guide-entry-renderer[title="YouTube Shorts"])
 
-! Hide shorts tab on channel pages
-www.youtube.com##yt-tab-shape[tab-title="Shorts"]
+! Приховати вкладку YouTube Shorts на сторінках каналів
+www.youtube.com##yt-tab-shape[tab-title="YouTube Shorts"]
 
-! Hide shorts filter/category on top of homepage and search pages
-www.youtube.com##yt-chip-cloud-chip-renderer:has(.ytChipShapeInactive:has-text(/^Shorts$/i))
+! Приховати фільтр/категорію YouTube Shorts угорі головної сторінки та сторінки пошуку
+www.youtube.com##yt-chip-cloud-chip-renderer:has(.ytChipShapeInactive:has-text(/^YouTube Shorts$/i))
 
-! Hide shorts sections on search page
+! Приховати секції YouTube Shorts на сторінці пошуку
 www.youtube.com##ytm-shorts-lockup-view-model-v2:upward(grid-shelf-view-model)
 
-!!! MOBILE !!!
+!!! МОБІЛЬНА ВЕРСІЯ !!!
 
-! Hide all videos with the shorts indicator
+! Приховати всі відео з позначкою YouTube Shorts
 m.youtube.com##ytm-thumbnail-overlay-time-status-renderer[data-style="SHORTS"]:upward(ytm-video-with-context-renderer)
 
-! Remove generic shorts shelf except on history page
+! Прибрати звичайну полицю YouTube Shorts, окрім сторінки історії
 m.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytm-reel-shelf-renderer
 
-! Hide shorts button in the bottom navigation bar
+! Приховати кнопку YouTube Shorts на нижній панелі навігації
 m.youtube.com##ytm-pivot-bar-item-renderer:has(.pivot-shorts)
 
-! Hide shorts sections except on history page
+! Приховати секції YouTube Shorts, окрім сторінки історії
 m.youtube.com##:matches-path(/^(?!\/feed\/history).*$/)ytm-shorts-lockup-view-model:upward(ytm-rich-section-renderer)
 
-! Hide shorts tab on channel pages
-m.youtube.com##yt-tab-shape[tab-title="Shorts"]
+! Приховати вкладку YouTube Shorts на сторінках каналів
+m.youtube.com##yt-tab-shape[tab-title="YouTube Shorts"]
 
-! Hide shorts filter/category on top of homepage and search pages
-www.youtube.com##ytm-chip-cloud-chip-renderer:has([aria-label="Shorts"])
+! Приховати фільтр/категорію YouTube Shorts угорі головної сторінки та сторінки пошуку
+www.youtube.com##ytm-chip-cloud-chip-renderer:has([aria-label="YouTube Shorts"])
 
-! Hide shorts sections on search page
+! Приховати секції YouTube Shorts на сторінці пошуку
 m.youtube.com##ytm-shorts-lockup-view-model:upward(grid-shelf-view-model)
